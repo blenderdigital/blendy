@@ -1,7 +1,7 @@
 {
   "name": "blendy",
   "displayName": "Blendy",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Your third-party delivery advisor. Reads your Uber Eats, DoorDash and Grubhub reports and shows you what's working, what isn't, and what to change across payout, pricing, campaigns and operations, so you keep more of every sale.",
   "author": {
     "name": "Blender Digital",

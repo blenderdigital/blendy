@@ -1,7 +1,5 @@
 # Blendy
 
-![Blendy, your third-party delivery advisor](assets/blendy-logo.png)
-
 Your third-party delivery advisor, by [Blender Digital](https://www.blenderdigital.co). Free for restaurant owners.
 
 Blendy reads your Uber Eats, DoorDash and Grubhub reports and shows you what's working, what isn't, and what to change, so you keep more of every sale. It covers payout, pricing, campaigns, operations and reviews.
