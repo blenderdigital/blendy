@@ -72,6 +72,8 @@ Sales: `order_subtotal`. Tax passed through: `order_sales_tax` plus `order_withh
 - Orders, average order, kept per order.
 - **Orders with a discount against full-price orders:** share of orders, average discount as a share of sales, and kept per dollar for each group.
 - Week by week, Monday to Sunday: sales, kept, orders. A jump in discounts often shows the day an offer started. Compare per day when the two periods differ in length.
+- Open days in each month, counted as days with orders, and sales per open day.
+- Commission as a share of sales after discounts. If it jumped, check it day by day. An introductory rate ending shows up on one date.
 - Pickup against delivery, when the file says which.
 
 ## Other reports

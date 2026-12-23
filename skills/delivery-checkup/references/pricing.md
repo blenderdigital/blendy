@@ -13,7 +13,7 @@ Many restaurants run their menu from Toast, Square, Otter or another system, so 
 ## Price in the restaurant
 
 1. The menu the owner shares: a link, photo or file.
-2. The restaurant's own website, or its own online ordering page for pickup. Search the web for the restaurant's name, town and "menu" or "order online", if web search is available.
+2. The restaurant's own website, if web search is available. Find its "Order online" page and pick the right location, which usually leads to its own pickup ordering page. Look for a "Menu" page or a printed menu in PDF too.
 3. The menu link on its Google listing.
 
 Check that the street address matches, since many brands have several locations. Online ordering prices for pickup are usually the same as in-store, but not always. Call them "your own online ordering prices" in the report. Don't use third-party copies of the menu, because they go out of date. If nothing turns up, say what was tried and ask for a photo of the menu.
@@ -24,5 +24,6 @@ Check that the street address matches, since many brands have several locations.
 
 - Compare the same thing: same size, same options, base price against base price. A meal is not a sandwich.
 - Compare the two apps with each other too. A gap on the same item is worth asking about, unless it is deliberate.
+- If a high-priced item also has an offer such as BOGO on it, judge the two together. The price may be covering the offer. Don't suggest changing both at once.
 - Average prices that include paid extras are not menu prices. Say "about" when using them.
 - Judge with the pricing section of `how-to-judge.md`.

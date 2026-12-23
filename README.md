@@ -33,6 +33,6 @@ Blendy reads your Uber Eats, DoorDash and Grubhub reports and shows you what's w
 - Only share reports for restaurants you own, manage or have permission to review.
 - Blendy gives general information, not legal, tax or accounting advice.
 
-Questions or a report it can't read: [blenderdigital.co](https://www.blenderdigital.co)
+Questions, a report it can't read, or a security concern: [hello@blenderdigital.co](mailto:hello@blenderdigital.co)
 
 Not made, endorsed or sponsored by Uber Eats, DoorDash or Grubhub.

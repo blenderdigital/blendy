@@ -16,6 +16,8 @@ Always say it in cents: "you kept 46 cents of every dollar of food sold". This i
 | 40s | Heavy promo spend. Fine for a short launch with a plan, not as a habit |
 | 30s or below | Something needs fixing. Look at the offers first, then ads and errors |
 
+**Count the open days first.** Months have different numbers of weekends, closed days and holidays. When sales move, compare sales per open day before calling it growth or decline.
+
 A lower number isn't bad on its own. Compare payout dollars too:
 
 - Sales up, payout up faster: the new sales are good ones.
