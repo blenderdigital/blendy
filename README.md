@@ -22,7 +22,7 @@ Blendy reads your Uber Eats, DoorDash and Grubhub reports and shows you what's w
 
 - **Reads:** the report files, screenshots and menus you share in the chat. If you ask it to compare prices and web search is on, it may look up your restaurant's public menu.
 - **Runs:** nothing of its own. Blendy is a set of written instructions, with no scripts or programs. The assistant does the math with its own tools.
-- **Sends:** nothing. Blendy has no server, no tracking and no account. Blender Digital does not receive your reports or your numbers. What you share in the chat is handled by the assistant you use, such as Claude, under its provider's own terms.
+- **Sends:** nothing. Blendy has no server, no tracking and no account. Blender Digital does not receive your reports or your numbers. What you share in the chat is handled by the assistant you use, such as Claude or ChatGPT, under its provider's own terms.
 
 [Privacy policy](https://www.blenderdigital.co/privacy-policy#blendy)
 
