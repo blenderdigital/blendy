@@ -6,7 +6,7 @@ Two prices are needed for each item: what it costs on the app, and what it costs
 
 Many restaurants run their menu from Toast, Square, Otter or another system, so the menu page in the delivery portal can be locked, empty or missing prices. That is normal. Use one of these instead:
 
-1. **DoorDash Product mix report.** The script prints an average price for each item: gross sales divided by number sold, before discounts. For an item with no paid options, that is the menu price. Don't rely on items with fewer than five sold.
+1. **DoorDash Product mix report.** Gross sales divided by total sold is the average price of each item before discounts. For an item with no paid options, that is the menu price. Don't rely on items with fewer than five sold.
 2. **Uber Eats Manager, Performance, Sales.** The "Sales ranking" list prints the price under each best seller, even when the menu is managed elsewhere. Ask the owner for a screenshot.
 3. **The store's own page on the app**, as a customer sees it. Ask the owner for the link or a screenshot. Read the regular price, not the discounted one.
 
